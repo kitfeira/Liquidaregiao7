@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kit Expositor Profissional para Feiras</title>
+    <meta name="description" content="Material gráfico e comunicação visual completa para fazer clientes pararem no seu stand e vender até 250% mais nas feiras. Pix instantâneo.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Poppins:wght@600;700&amp;display=swap');
+        
+        body { font-family: 'Inter', system_ui, sans-serif; }
+        .headline-font { font-family: 'Poppins', sans-serif; }
+
+        .hero-bg {
+            background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.65)), url('https://picsum.photos/id/1015/2000/1200') center/cover no-repeat;
+        }
+
+        .card-hover {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .card-hover:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+        }
+
+        .modal {
+            animation: modalPop 0.3s ease forwards;
+        }
+        @keyframes modalPop {
+            0% { transform: scale(0.85); opacity: 0; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+        
+        .obrigatorio {
+            background: #fefce8;
+            color: #854d0e;
+            font-size: 0.75rem;
+            padding: 2px 8px;
+            border-radius: 9999px;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-900">
+
+    <!-- HEADER -->
+    <header class="fixed top-0 w-full bg-white shadow z-50">
+        <div class="max-w-6xl mx-auto px-5 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-emerald-600 rounded-2xl flex items-center justify-center text-white text-3xl font-bold">K</div>
+                <span class="text-3xl font-bold headline-font tracking-tight">KitFeira</span>
+            </div>
+            <a href="#pacotes" class="bg-emerald-600 text-white px-7 py-3 rounded-3xl font-semibold text-sm active:scale-95 transition">VER PACOTES</a>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero-bg min-h-screen flex items-center pt-16">
+        <div class="max-w-6xl mx-auto px-5 text-white text-center">
+            <div class="max-w-3xl mx-auto">
+                <div class="inline-flex bg-white/20 backdrop-blur px-6 py-2 rounded-3xl text-sm mb-8 font-medium">
+                    <span class="bg-emerald-400 w-2.5 h-2.5 rounded-full animate-pulse mr-2"></span>
+                    PRONTO PARA A PRÓXIMA FEIRA?
+                </div>
+                
+                <h1 class="headline-font text-5xl md:text-6xl font-bold leading-none tracking-tighter mb-6">
+                    Faça clientes pararem no seu stand<br>e aumente suas vendas em até <span class="text-emerald-400">250%</span>
+                </h1>
+                
+                <p class="text-2xl text-white/90 max-w-2xl mx-auto mb-10">
+                    Kits completos de comunicação visual e material gráfico para empreendedores que querem se destacar em feiras de alto movimento.
+                </p>
+                
+                <button onclick="document.getElementById('pacotes').scrollIntoView({behavior:'smooth'})" 
+                        class="w-full sm:w-auto bg-emerald-600 hover:bg-emerald-700 text-white text-2xl font-bold px-14 py-8 rounded-3xl shadow-2xl shadow-emerald-700/50 active:scale-95 transition-all flex items-center justify-center gap-4 mx-auto">
+                    QUERO MEU KIT PARA FEIRA
+                    <span class="text-4xl">→</span>
+                </button>
+                
+                <div class="mt-12 flex flex-wrap justify-center gap-x-8 gap-y-3 text-sm opacity-80">
+                    <div class="flex items-center gap-2"><span class="text-emerald-400">✓</span> Pix em segundos</div>
+                    <div class="flex items-center gap-2"><span class="text-emerald-400">✓</span> Artes em até 48h</div>
+                    <div class="flex items-center gap-2"><span class="text-emerald-400">✓</span> +380 expositores atendidos</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROBLEMA -->
+    <section class="py-20 bg-zinc-50">
+        <div class="max-w-6xl mx-auto px-5">
+            <div class="text-center mb-12">
+                <span class="bg-red-100 text-red-700 px-6 py-2 rounded-3xl text-sm font-bold">EM FEIRAS DE ALTO FLUXO</span>
+                <h2 class="headline-font text-4xl font-bold mt-4">quem não chama atenção fica invisível</h2>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-10 items-center">
+                <img src="https://picsum.photos/id/201/800/620" alt="Stand vazio e frustrado" 
+                     class="rounded-3xl shadow-2xl w-full">
+                
+                <div class="space-y-8">
+                    <div class="flex gap-5">
+                        <div class="w-10 h-10 bg-red-100 text-red-600 rounded-2xl flex items-center justify-center text-3xl flex-shrink-0">1</div>
+                        <div>
+                            <h4 class="font-semibold text-xl">Visitantes passam rápido</h4>
+                            <p class="text-zinc-600">Centenas de pessoas caminham olhando apenas o que chama atenção visual.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-5">
+                        <div class="w-10 h-10 bg-red-100 text-red-600 rounded-2xl flex items-center justify-center text-3xl flex-shrink-0">2</div>
+                        <div>
+                            <h4 class="font-semibold text-xl">Stand sem identidade visual</h4>
+                            <p class="text-zinc-600">Sem banner chamativo ou preço atrativo, seu produto fica invisível.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-5">
+                        <div class="w-10 h-10 bg-red-100 text-red-600 rounded-2xl flex items-center justify-center text-3xl flex-shrink-0">3</div>
+                        <div>
+                            <h4 class="font-semibold text-xl">Falta material para entregar</h4>
+                            <p class="text-zinc-600">Cliente passa, mas não leva nada seu para lembrar depois.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-5">
+                        <div class="w-10 h-10 bg-red-100 text-red-600 rounded-2xl flex items-center justify-center text-3xl flex-shrink-0">4</div>
+                        <div>
+                            <h4 class="font-semibold text-xl">Aparência amadora</h4>
+                            <p class="text-zinc-600">O cliente prefere o stand ao lado que parece mais profissional.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOLUÇÃO -->
+    <section class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-5">
+            <div class="text-center mb-12">
+                <h2 class="headline-font text-4xl font-bold">Transforme seu stand em um ponto de atenção</h2>
+                <p class="text-xl text-zinc-600 mt-3">Comunicação visual clara + produto vitrine com preço chamativo</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="order-2 md:order-1 space-y-9">
+                    <div class="flex gap-6">
+                        <div class="text-5xl">🎯</div>
+                        <div>
+                            <h4 class="font-bold text-2xl">Banner e testeira chamativos</h4>
+                            <p class="text-zinc-600">Cliente para na hora ao ver preço e oferta clara.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-6">
+                        <div class="text-5xl">📇</div>
+                        <div>
+                            <h4 class="font-bold text-2xl">Cartões + panfletos profissionais</h4>
+                            <p class="text-zinc-600">Cliente leva seu contato e lembra de você depois.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-6">
+                        <div class="text-5xl">📸</div>
+                        <div>
+                            <h4 class="font-bold text-2xl">Produto vitrine com preço atrativo</h4>
+                            <p class="text-zinc-600">Arte pronta para destacar seu melhor produto.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-6">
+                        <div class="text-5xl">📍</div>
+                        <div>
+                            <h4 class="font-bold text-2xl">Orientação completa de stand</h4>
+                            <p class="text-zinc-600">Posicionamento e fluxo que maximizam as vendas.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <img src="https://picsum.photos/id/29/800/620" alt="Stand lotado de clientes" 
+                     class="rounded-3xl shadow-2xl order-1 md:order-2">
+            </div>
+        </div>
+    </section>
+
+    <!-- RESULTADOS -->
+    <section class="py-20 bg-emerald-950 text-white">
+        <div class="max-w-5xl mx-auto px-5 text-center">
+            <h2 class="headline-font text-4xl font-bold">Clientes relatam até 250% mais vendas</h2>
+            <p class="max-w-xl mx-auto mt-4 text-emerald-100 text-xl">
+                Porque o cliente para, conversa e compra quando vê comunicação visual clara.
+            </p>
+            
+            <img src="https://picsum.photos/id/160/1200/420" alt="Empreendedor comemorando vendas" 
+                 class="mx-auto mt-14 rounded-3xl shadow-2xl">
+        </div>
+    </section>
+
+    <!-- PACOTES -->
+    <section id="pacotes" class="py-24 bg-white">
+        <div class="max-w-6xl mx-auto px-5">
+            <div class="text-center mb-6">
+                <span class="bg-emerald-100 text-emerald-700 px-6 py-2 rounded-3xl text-sm font-bold">ESCOLHA SEU KIT</span>
+                <h2 class="headline-font text-5xl font-bold mt-4">Kits completos de comunicação visual</h2>
+            </div>
+            
+            <!-- AVISO OBRIGATÓRIO -->
+            <div class="max-w-xl mx-auto bg-amber-100 border border-amber-300 rounded-3xl p-5 text-center mb-12">
+                <span class="obrigatorio">OBRIGATÓRIO EM TODOS OS PACOTES</span>
+                <p class="font-semibold text-amber-800 mt-2">Arte para testeira da barraca (identificação oficial na feira)</p>
+                <p class="text-xs text-amber-700">Sem essa arte você não consegue expor com aparência profissional.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                
+                <!-- BÁSICO - AGORA MAIS VANTAJOSO -->
+                <div class="card-hover bg-white border border-zinc-200 rounded-3xl p-8 flex flex-col">
+                    <div class="text-emerald-600 uppercase tracking-widest text-sm font-bold">BÁSICO</div>
+                    <div class="mt-3 flex items-baseline">
+                        <span class="text-6xl font-bold">R$</span>
+                        <span class="text-7xl headline-font font-bold">390</span>
+                    </div>
+                    
+                    <ul class="mt-8 space-y-4 flex-1 text-zinc-700">
+                        <li>✅ Banner produto vitrine com preço atrativo</li>
+                        <li>✅ 500 panfletos cardápio/cupom (estilo Burger King)</li>
+                        <li>✅ <span class="obrigatorio text-[10px]">OBRIGATÓRIO</span> Arte para testeira da barraca (identificação na feira)</li>
+                        <li>✅ Banner digital animado para enviar pro Instagram oficial</li>
+                    </ul>
+                    
+                    <button onclick="abrirModal('Básico', 390)" 
+                            class="mt-10 bg-zinc-900 text-white py-7 rounded-3xl font-semibold text-lg active:scale-95 transition">
+                        Comprar Básico
+                    </button>
+                </div>
+                
+                <!-- PROFISSIONAL - MAIS VENDIDO -->
+                <div class="card-hover relative bg-white border-2 border-emerald-600 rounded-3xl p-8 flex flex-col scale-[1.03] shadow-2xl">
+                    <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-emerald-600 text-white text-xs font-bold px-9 py-1 rounded-full">MAIS VENDIDO</div>
+                    
+                    <div class="text-emerald-600 uppercase tracking-widest text-sm font-bold">PROFISSIONAL</div>
+                    <div class="mt-3 flex items-baseline">
+                        <span class="text-6xl font-bold">R$</span>
+                        <span class="text-7xl headline-font font-bold">690</span>
+                    </div>
+                    
+                    <ul class="mt-8 space-y-4 flex-1 text-zinc-700">
+                        <li>✅ Banner produto vitrine com preço atrativo</li>
+                        <li>✅ 1.000 panfletos cardápio/cupom (estilo Burger King)</li>
+                        <li>✅ <span class="obrigatorio text-[10px]">OBRIGATÓRIO</span> Arte para testeira da barraca</li>
+                        <li>✅ Banner digital animado para Instagram</li>
+                        <li>✅ Registro fotográfico do stand</li>
+                        <li>✅ Orientação completa de stand</li>
+                    </ul>
+                    
+                    <button onclick="abrirModal('Profissional', 690)" 
+                            class="mt-10 bg-emerald-600 text-white py-7 rounded-3xl font-semibold text-lg shadow-lg active:scale-95 transition">
+                        Comprar Profissional
+                    </button>
+                </div>
+                
+                <!-- STAND PROFISSIONAL -->
+                <div class="card-hover bg-white border border-zinc-200 rounded-3xl p-8 flex flex-col">
+                    <div class="text-emerald-600 uppercase tracking-widest text-sm font-bold">STAND PROFISSIONAL</div>
+                    <div class="mt-3 flex items-baseline">
+                        <span class="text-6xl font-bold">R$</span>
+                        <span class="text-7xl headline-font font-bold">990</span>
+                    </div>
+                    
+                    <ul class="mt-8 space-y-4 flex-1 text-zinc-700">
+                        <li>✅ Banner produto vitrine com preço atrativo</li>
+                        <li>✅ 1.000 panfletos cardápio/cupom (estilo Burger King)</li>
+                        <li>✅ <span class="obrigatorio text-[10px]">OBRIGATÓRIO</span> Arte para testeira da barraca</li>
+                        <li>✅ Banner digital animado para Instagram</li>
+                        <li>✅ Registro fotográfico do stand</li>
+                        <li>✅ 1.000 cartões de visita premium</li>
+                        <li>✅ Vídeo resumo do expositor (15s para Instagram)</li>
+                        <li>✅ 10 cardápios plastificados</li>
+                        <li>✅ Camisa personalizada do time</li>
+                        <li>✅ Orientação completa + checklist</li>
+                    </ul>
+                    
+                    <button onclick="abrirModal('Stand Profissional', 990)" 
+                            class="mt-10 bg-zinc-900 text-white py-7 rounded-3xl font-semibold text-lg active:scale-95 transition">
+                        Comprar Stand Profissional
+                    </button>
+                </div>
+            </div>
+            
+            <!-- OBSERVAÇÃO -->
+            <div class="mt-16 bg-amber-50 border border-amber-300 rounded-3xl p-8 max-w-xl mx-auto text-center">
+                <p class="font-semibold text-amber-800">⚠️ Devido à alta demanda da gráfica parceira, cartões de visita e panfletos podem ficar prontos durante a própria feira.</p>
+                <p class="text-sm text-amber-700 mt-3">Você recebe todas as artes digitais (inclusive a testeira obrigatória) em até 48h após o pagamento.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- DEPOIMENTOS -->
+    <section class="py-20 bg-zinc-50">
+        <div class="max-w-6xl mx-auto px-5">
+            <h2 class="text-center headline-font text-4xl font-bold mb-12">O que os expositores estão falando</h2>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-3xl shadow">
+                    <img src="https://picsum.photos/id/64/64/64" alt="Marcos" class="w-14 h-14 rounded-2xl mb-4">
+                    <p class="italic text-zinc-700">"Depois que coloquei o banner com preço chamando atenção começou a parar gente toda hora. Vendi mais em um dia do que na feira inteira anterior."</p>
+                    <div class="mt-6 font-semibold">Marcos Oliveira – Feira do Empreendedor SP</div>
+                </div>
+                
+                <div class="bg-white p-8 rounded-3xl shadow">
+                    <img src="https://picsum.photos/id/1005/64/64" alt="Camila" class="w-14 h-14 rounded-2xl mb-4">
+                    <p class="italic text-zinc-700">"Antes o pessoal passava direto. Agora com a arte da vitrine e os panfletos perguntam do produto o tempo todo. Valeu cada centavo!"</p>
+                    <div class="mt-6 font-semibold">Camila Santos – Expo Rio</div>
+                </div>
+                
+                <div class="bg-white p-8 rounded-3xl shadow">
+                    <img src="https://picsum.photos/id/201/64/64" alt="Rafael" class="w-14 h-14 rounded-2xl mb-4">
+                    <p class="italic text-zinc-700">"Meu stand ficou muito mais profissional. O logo novo e a orientação fizeram toda diferença. Recomendo pra qualquer um que vai pra feira."</p>
+                    <div class="mt-6 font-semibold">Rafael Mendes – Expo Minas</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="bg-emerald-600 py-20 text-white text-center">
+        <div class="max-w-2xl mx-auto px-5">
+            <h2 class="headline-font text-5xl font-bold">Garante seu kit antes da próxima feira</h2>
+            <p class="mt-6 text-2xl">Vagas limitadas por causa da gráfica parceira</p>
+            
+            <button onclick="document.getElementById('pacotes').scrollIntoView({behavior:'smooth'})" 
+                    class="mt-12 bg-white text-emerald-700 text-3xl font-bold px-16 py-8 rounded-3xl active:scale-95 transition shadow-2xl">
+                    COMPRAR AGORA COM PIX
+            </button>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-zinc-950 text-white py-12 text-center text-sm">
+        <p>© 2026 KitFeiraPro • Pagamento via Pix • Chave PicPay: 16492630742</p>
+    </footer>
+
+    <!-- MODAL PIX -->
+    <div id="modalPix" class="hidden fixed inset-0 bg-black/70 z-50 flex items-center justify-center p-5">
+        <div class="modal bg-white max-w-md w-full rounded-3xl overflow-hidden">
+            <div class="bg-emerald-600 px-8 py-6 text-white flex justify-between">
+                <div>
+                    <div class="text-xs opacity-75">PAGAMENTO PIX</div>
+                    <div id="modalPacote" class="text-3xl font-bold headline-font"></div>
+                </div>
+                <button onclick="fecharModal()" class="text-4xl">×</button>
+            </div>
+            
+            <div class="p-8">
+                <div class="flex justify-between mb-10">
+                    <div>
+                        <div class="text-xs text-zinc-500">VALOR TOTAL</div>
+                        <div id="modalValor" class="text-6xl font-bold text-emerald-700 headline-font">R$ 690</div>
+                    </div>
+                    <div class="text-right">
+                        <div class="text-xs text-zinc-500">CHAVE PIX (PicPay)</div>
+                        <div class="font-mono text-3xl tracking-widest text-zinc-800">16492630742</div>
+                    </div>
+                </div>
+                
+                <button onclick="copiarPix()" 
+                        class="w-full bg-zinc-900 hover:bg-black py-7 text-white rounded-3xl text-xl font-semibold flex items-center justify-center gap-3 transition">
+                    COPIAR CHAVE PIX
+                    <span class="text-2xl">📋</span>
+                </button>
+                
+                <div class="text-center mt-8 text-xs text-zinc-400">
+                    Abra seu app bancário → Cole a chave → Coloque o valor exato
+                </div>
+            </div>
+            
+            <div onclick="fecharModal()" class="border-t py-5 text-center text-sm text-zinc-400 cursor-pointer">
+                Já paguei • Fechar
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function abrirModal(pacote, valor) {
+            document.getElementById('modalPacote').textContent = pacote;
+            document.getElementById('modalValor').innerHTML = `R$ ${valor},00`;
+            document.getElementById('modalPix').classList.remove('hidden');
+            document.getElementById('modalPix').classList.add('flex');
+            document.body.style.overflow = 'hidden';
+        }
+        
+        function fecharModal() {
+            const modal = document.getElementById('modalPix');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            document.body.style.overflow = 'visible';
+        }
+        
+        function copiarPix() {
+            navigator.clipboard.writeText("16492630742").then(() => {
+                const btn = event.currentTarget;
+                const original = btn.innerHTML;
+                btn.innerHTML = `✅ CHAVE COPIADA!`;
+                btn.style.backgroundColor = '#10b981';
+                
+                setTimeout(() => {
+                    btn.innerHTML = original;
+                    btn.style.backgroundColor = '';
+                    alert("✅ Chave Pix copiada!\n\nValor: " + document.getElementById('modalValor').innerText + "\n\nAbra seu app bancário e cole: 16492630742");
+                }, 1800);
+            });
+        }
+        
+        document.addEventListener('keydown', e => {
+            if (e.key === "Escape") fecharModal();
+        });
+        
+        window.onload = () => console.log('%c✅ Landing Page atualizada - Percepção de valor reforçada no Básico', 'color:#10b981;font-weight:bold');
+    </script>
+</body>
+</html>
